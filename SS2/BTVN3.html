@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quan ly sach muon</title>
+</head>
+<body>
+    <script>
+        let bookName;
+        let borrowerName;
+        let favoriteLevel;
+
+        bookName = prompt("Nhập tên sách:");
+        borrowerName = prompt("Nhập tên người mượn:");
+        favoriteLevel = parseInt(prompt("Nhập mức độ yêu thích (từ 1 đến 5):"));
+
+        if (favoriteLevel === 5 || favoriteLevel === 4) {
+            alert("Đây là cuốn sách yêu thích của bạn, hãy đọc ngay!");
+        } else if (favoriteLevel === 3) {
+            alert("Sách này khá ổn, có thể mượn");
+        } else if (favoriteLevel === 2 || favoriteLevel === 1) {
+            alert("Sách này bạn có thể cân nhắc mượn lại sau");
+        } else {
+            alert("Mức độ yêu thích không hợp lệ");
+        }
+    </script>
+</body>
+</html>
